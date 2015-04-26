@@ -23,8 +23,8 @@ Since the API of OpenCCL is very simple, instead of a function-by-function descr
 Below is a sample code snippet which orders input vertices given access patterns between them. To represent access patterns between vertices, edges between vertices are made.  
 
     // Include OpenCCL header file and enable its namespace.
-    #include <OpenCCL.h>`
-    using namespace OpenCCL;`
+    #include <OpenCCL.h>
+    using namespace OpenCCL;
 
     int main()
     {
