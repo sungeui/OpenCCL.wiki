@@ -19,13 +19,15 @@ Setting up the library for use in your application is simple.
 ## OpenCCL API
 Since the API of OpenCCL is very simple, instead of a function-by-function description of the class, we will present a simple example code to illustrate the usage. If you are looking for more elaborate information please go through OpenCCL.h, which contains elaborate function descriptions. 
 
-{
-// Include OpenCCL header file and enable its namespace.
-#include <OpenCCL.h>
-using namespace OpenCCL;
+### An example
+Below is a sample code snippet which orders input vertices given access patterns between them. To represent access patterns between vertices, edges between vertices are made.  
 
-int main()
-{
+    // Include OpenCCL header file and enable its namespace.
+    #include <OpenCCL.h>`
+    using namespace OpenCCL;`
+
+    int main()
+    {
 	...
 
 	printf (" A sample mesh:\n"); 
@@ -56,12 +58,7 @@ int main()
 
 
 	...
-}
-}
-
-An example
-Below is a sample code snippet which orders input vertices given access patterns between them. To represent access patterns between vertices, edges between vertices are made.  
-
+    }
 
 Note: Previously I wrote that ith vertex is mapped into Order [i]. But this is incorrect. Order [i] has an original vertex id in ith position in the computed vertex ordering. Sorry about the incorrect information.
 
